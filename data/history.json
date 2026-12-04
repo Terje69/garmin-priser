@@ -37378,15 +37378,20 @@
    "p10": 5600,
    "antall": 2
   },
+  "Enduro 4": {
+   "median": 8500,
+   "p10": 8500,
+   "antall": 1
+  },
   "Epix": {
    "median": 4500,
    "p10": 2900,
    "antall": 3
   },
   "Epix 2": {
-   "median": 3345,
-   "p10": 1550,
-   "antall": 12
+   "median": 3400,
+   "p10": 1600,
+   "antall": 13
   },
   "Epix 5": {
    "median": 4199,
@@ -37394,9 +37399,9 @@
    "antall": 1
   },
   "Fenix": {
-   "median": 5590,
-   "p10": 2037,
-   "antall": 4
+   "median": 4690,
+   "p10": 1740,
+   "antall": 5
   },
   "Fenix 3": {
    "median": 500,
@@ -37404,14 +37409,14 @@
    "antall": 1
   },
   "Fenix 5": {
-   "median": 790,
+   "median": 800,
    "p10": 500,
-   "antall": 20
+   "antall": 21
   },
   "Fenix 6": {
-   "median": 1500,
+   "median": 1525,
    "p10": 1000,
-   "antall": 39
+   "antall": 40
   },
   "Fenix 7": {
    "median": 3900,
@@ -37419,9 +37424,9 @@
    "antall": 25
   },
   "Fenix 8": {
-   "median": 6999,
+   "median": 7000,
    "p10": 5650,
-   "antall": 37
+   "antall": 36
   },
   "Fenix 9": {
    "median": 11449,
@@ -37434,29 +37439,29 @@
    "antall": 4
   },
   "Forerunner 165": {
-   "median": 1950,
-   "p10": 1798,
-   "antall": 9
+   "median": 1850,
+   "p10": 1731,
+   "antall": 10
   },
   "Forerunner 235": {
-   "median": 2000,
-   "p10": 2000,
-   "antall": 1
+   "median": 1250,
+   "p10": 650,
+   "antall": 2
   },
   "Forerunner 245": {
    "median": 700,
-   "p10": 500,
-   "antall": 7
+   "p10": 550,
+   "antall": 6
   },
   "Forerunner 255": {
    "median": 1800,
-   "p10": 1500,
-   "antall": 14
+   "p10": 1520,
+   "antall": 13
   },
   "Forerunner 265": {
-   "median": 2750,
-   "p10": 2000,
-   "antall": 21
+   "median": 2675,
+   "p10": 2010,
+   "antall": 22
   },
   "Forerunner 310": {
    "median": 500,
@@ -37484,9 +37489,9 @@
    "antall": 1
   },
   "Forerunner 645": {
-   "median": 900,
-   "p10": 780,
-   "antall": 3
+   "median": 750,
+   "p10": 540,
+   "antall": 5
   },
   "Forerunner 735": {
    "median": 550,
@@ -37494,9 +37499,9 @@
    "antall": 2
   },
   "Forerunner 745": {
-   "median": 925,
-   "p10": 800,
-   "antall": 6
+   "median": 850,
+   "p10": 799,
+   "antall": 5
   },
   "Forerunner 920": {
    "median": 570,
@@ -37519,13 +37524,13 @@
    "antall": 11
   },
   "Forerunner 965": {
-   "median": 3300,
+   "median": 3350,
    "p10": 3000,
-   "antall": 17
+   "antall": 15
   },
   "Forerunner 970": {
    "median": 5925,
-   "p10": 5350,
+   "p10": 5500,
    "antall": 8
   },
   "Instinct": {
@@ -37560,13 +37565,13 @@
   },
   "Venu 2": {
    "median": 1475,
-   "p10": 1150,
-   "antall": 6
+   "p10": 1170,
+   "antall": 8
   },
   "Venu 3": {
-   "median": 2200,
-   "p10": 1700,
-   "antall": 5
+   "median": 2100,
+   "p10": 1750,
+   "antall": 6
   },
   "Venu 4": {
    "median": 4500,
@@ -37574,9 +37579,9 @@
    "antall": 1
   },
   "Vivoactive 4": {
-   "median": 800,
+   "median": 900,
    "p10": 800,
-   "antall": 3
+   "antall": 4
   },
   "Vivoactive 5": {
    "median": 1400,
