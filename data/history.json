@@ -38052,5 +38052,252 @@
    "p10": 500,
    "antall": 1
   }
+ },
+ "2026-12-07": {
+  "Approach": {
+   "median": 4000,
+   "p10": 1320,
+   "antall": 3
+  },
+  "Enduro 3": {
+   "median": 6000,
+   "p10": 5600,
+   "antall": 2
+  },
+  "Enduro 4": {
+   "median": 8500,
+   "p10": 8500,
+   "antall": 1
+  },
+  "Epix": {
+   "median": 3350,
+   "p10": 2670,
+   "antall": 2
+  },
+  "Epix 2": {
+   "median": 3550,
+   "p10": 1650,
+   "antall": 14
+  },
+  "Epix 5": {
+   "median": 4199,
+   "p10": 4199,
+   "antall": 1
+  },
+  "Fenix": {
+   "median": 5590,
+   "p10": 2037,
+   "antall": 4
+  },
+  "Fenix 3": {
+   "median": 950,
+   "p10": 950,
+   "antall": 1
+  },
+  "Fenix 5": {
+   "median": 760,
+   "p10": 500,
+   "antall": 21
+  },
+  "Fenix 6": {
+   "median": 1525,
+   "p10": 1000,
+   "antall": 42
+  },
+  "Fenix 7": {
+   "median": 3500,
+   "p10": 2954,
+   "antall": 22
+  },
+  "Fenix 8": {
+   "median": 7000,
+   "p10": 6060,
+   "antall": 39
+  },
+  "Fenix 9": {
+   "median": 10500,
+   "p10": 8980,
+   "antall": 10
+  },
+  "Forerunner": {
+   "median": 3000,
+   "p10": 1200,
+   "antall": 3
+  },
+  "Forerunner 165": {
+   "median": 1900,
+   "p10": 1700,
+   "antall": 11
+  },
+  "Forerunner 170": {
+   "median": 1990,
+   "p10": 1990,
+   "antall": 1
+  },
+  "Forerunner 235": {
+   "median": 1000,
+   "p10": 600,
+   "antall": 2
+  },
+  "Forerunner 245": {
+   "median": 700,
+   "p10": 570,
+   "antall": 8
+  },
+  "Forerunner 255": {
+   "median": 1825,
+   "p10": 1590,
+   "antall": 10
+  },
+  "Forerunner 265": {
+   "median": 2650,
+   "p10": 1990,
+   "antall": 20
+  },
+  "Forerunner 310": {
+   "median": 500,
+   "p10": 500,
+   "antall": 1
+  },
+  "Forerunner 45": {
+   "median": 720,
+   "p10": 576,
+   "antall": 2
+  },
+  "Forerunner 55": {
+   "median": 775,
+   "p10": 590,
+   "antall": 10
+  },
+  "Forerunner 570": {
+   "median": 3650,
+   "p10": 3530,
+   "antall": 2
+  },
+  "Forerunner 610": {
+   "median": 700,
+   "p10": 700,
+   "antall": 1
+  },
+  "Forerunner 645": {
+   "median": 750,
+   "p10": 540,
+   "antall": 5
+  },
+  "Forerunner 735": {
+   "median": 600,
+   "p10": 600,
+   "antall": 1
+  },
+  "Forerunner 745": {
+   "median": 850,
+   "p10": 799,
+   "antall": 5
+  },
+  "Forerunner 920": {
+   "median": 570,
+   "p10": 570,
+   "antall": 1
+  },
+  "Forerunner 935": {
+   "median": 1500,
+   "p10": 1500,
+   "antall": 1
+  },
+  "Forerunner 945": {
+   "median": 1400,
+   "p10": 999,
+   "antall": 11
+  },
+  "Forerunner 955": {
+   "median": 2800,
+   "p10": 2200,
+   "antall": 13
+  },
+  "Forerunner 965": {
+   "median": 3350,
+   "p10": 3000,
+   "antall": 14
+  },
+  "Forerunner 970": {
+   "median": 5925,
+   "p10": 5500,
+   "antall": 6
+  },
+  "Instinct": {
+   "median": 1800,
+   "p10": 1800,
+   "antall": 1
+  },
+  "Instinct 2": {
+   "median": 1900,
+   "p10": 1460,
+   "antall": 5
+  },
+  "Instinct 3": {
+   "median": 2400,
+   "p10": 2020,
+   "antall": 5
+  },
+  "Lily 2": {
+   "median": 2500,
+   "p10": 2500,
+   "antall": 1
+  },
+  "Quatix 7": {
+   "median": 4999,
+   "p10": 4999,
+   "antall": 1
+  },
+  "Venu": {
+   "median": 950,
+   "p10": 830,
+   "antall": 2
+  },
+  "Venu 2": {
+   "median": 1500,
+   "p10": 550,
+   "antall": 11
+  },
+  "Venu 3": {
+   "median": 1950,
+   "p10": 1703,
+   "antall": 8
+  },
+  "Venu 4": {
+   "median": 3900,
+   "p10": 3667,
+   "antall": 7
+  },
+  "Venu X1": {
+   "median": 6000,
+   "p10": 6000,
+   "antall": 1
+  },
+  "Vivoactive 4": {
+   "median": 900,
+   "p10": 730,
+   "antall": 4
+  },
+  "Vivoactive 5": {
+   "median": 1790,
+   "p10": 919,
+   "antall": 9
+  },
+  "Vivoactive 6": {
+   "median": 2624,
+   "p10": 2525,
+   "antall": 2
+  },
+  "Vivofit": {
+   "median": 500,
+   "p10": 500,
+   "antall": 1
+  },
+  "Vivomove": {
+   "median": 2900,
+   "p10": 2900,
+   "antall": 1
+  }
  }
 }
