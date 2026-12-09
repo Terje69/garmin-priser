@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-08 23:13",
+ "oppdatert": "2026-12-09 19:42",
  "kostnader": {
   "frakt_kr": 80,
   "fikskostnad_kr": 150,
@@ -769,7 +769,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/379307348",
    "publisert": "2026-06-04",
    "forst_sett": "2026-07-08 13:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -3825,7 +3825,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/323596295",
    "publisert": "2026-07-01",
    "forst_sett": "2026-07-08 13:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -4512,15 +4512,15 @@
   },
   "465741344": {
    "finnkode": "465741344",
-   "tittel": "Garmin Forerunner 645 pulsklokke",
+   "tittel": "Garmin Forerunner 645 pulsklokke (gratis frakt)",
    "modell": "Forerunner 645",
-   "pris": 1300,
+   "pris": 1000,
    "sted": "Drammen",
    "url": "https://www.finn.no/recommerce/forsale/item/465741344",
    "publisert": "2026-06-02",
    "forst_sett": "2026-07-08 13:44",
-   "sist_sett": "2026-09-06 11:10",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "pris": 1400,
@@ -4529,6 +4529,10 @@
     {
      "dato": "2026-08-07",
      "pris": 1300
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 1000
     }
    ]
   },
@@ -9837,7 +9841,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/467970575",
    "publisert": "2026-06-24",
    "forst_sett": "2026-07-08 13:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -42053,7 +42057,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/451886763",
    "publisert": "2026-08-06",
    "forst_sett": "2026-08-07 01:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -53223,7 +53227,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/473452533",
    "publisert": "2026-08-16",
    "forst_sett": "2026-08-16 07:28",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -61139,7 +61143,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/474191888",
    "publisert": "2026-08-22",
    "forst_sett": "2026-08-22 13:20",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -61793,7 +61797,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/474205091",
    "publisert": "2026-08-22",
    "forst_sett": "2026-08-22 20:29",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -65561,7 +65565,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/463934187",
    "publisert": "2026-08-25",
    "forst_sett": "2026-08-25 20:38",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75405,7 +75409,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/357175537",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75461,7 +75465,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/357176309",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75513,7 +75517,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/450734551",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75535,7 +75539,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/368262958",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75565,7 +75569,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/368263237",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75595,7 +75599,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/337457350",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75629,7 +75633,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/450750095",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75655,7 +75659,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/450745501",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -75681,7 +75685,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/450735999",
    "publisert": "2026-09-01",
    "forst_sett": "2026-09-01 17:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -84379,7 +84383,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/475886888",
    "publisert": "2026-09-08",
    "forst_sett": "2026-09-08 16:55",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -85947,7 +85951,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476003575",
    "publisert": "2026-09-09",
    "forst_sett": "2026-09-09 22:32",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -88541,7 +88545,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/450785304",
    "publisert": "2026-09-11",
    "forst_sett": "2026-09-11 16:51",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -92135,7 +92139,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476348759",
    "publisert": "2026-09-13",
    "forst_sett": "2026-09-13 22:24",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -92449,7 +92453,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476318789",
    "publisert": "2026-09-13",
    "forst_sett": "2026-09-13 22:24",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -93241,7 +93245,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476414024",
    "publisert": "2026-09-14",
    "forst_sett": "2026-09-14 18:48",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -100439,7 +100443,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476812560",
    "publisert": "2026-09-19",
    "forst_sett": "2026-09-19 22:08",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -101631,7 +101635,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476901078",
    "publisert": "2026-09-20",
    "forst_sett": "2026-09-20 22:24",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -101777,7 +101781,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476889980",
    "publisert": "2026-09-20",
    "forst_sett": "2026-09-20 22:24",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -103887,7 +103891,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/477041816",
    "publisert": "2026-09-22",
    "forst_sett": "2026-09-22 11:38",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -120631,7 +120635,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/478009051",
    "publisert": "2026-10-05",
    "forst_sett": "2026-10-05 14:04",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -121309,7 +121313,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/478062804",
    "publisert": "2026-10-05",
    "forst_sett": "2026-10-06 01:48",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -122803,7 +122807,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/478121837",
    "publisert": "2026-10-06",
    "forst_sett": "2026-10-07 00:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -135521,8 +135525,8 @@
    "url": "https://www.finn.no/recommerce/forsale/item/478895357",
    "publisert": "2026-10-17",
    "forst_sett": "2026-10-17 11:01",
-   "sist_sett": "2026-12-07 17:41",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-10-17",
@@ -139338,12 +139342,12 @@
    "finnkode": "479085888",
    "tittel": "Garmin Fenix 8 Solar 47mm",
    "modell": "Fenix 8",
-   "pris": 6799,
+   "pris": 6199,
    "sted": "Oslo",
    "url": "https://www.finn.no/recommerce/forsale/item/479085888",
    "publisert": "2026-10-19",
    "forst_sett": "2026-10-19 19:20",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -139353,6 +139357,10 @@
     {
      "dato": "2026-12-08",
      "pris": 6799
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 6199
     }
    ]
   },
@@ -141967,7 +141975,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/479225104",
    "publisert": "2026-10-21",
    "forst_sett": "2026-10-21 17:50",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -143837,7 +143845,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/479239940",
    "publisert": "2026-10-22",
    "forst_sett": "2026-10-22 23:14",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -145642,17 +145650,21 @@
    "finnkode": "479414171",
    "tittel": "Garmin QuickFit 26 Titanium black",
    "modell": "Annet",
-   "pris": 2200,
+   "pris": 1900,
    "sted": "Hvam",
    "url": "https://www.finn.no/recommerce/forsale/item/479414171",
    "publisert": "2026-10-24",
    "forst_sett": "2026-10-24 16:16",
-   "sist_sett": "2026-10-27 17:12",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-10-24",
      "pris": 2200
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 1900
     }
    ]
   },
@@ -145905,7 +145917,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/479477498",
    "publisert": "2026-10-24",
    "forst_sett": "2026-10-24 22:19",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -153735,7 +153747,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/479948015",
    "publisert": "2026-10-31",
    "forst_sett": "2026-10-31 11:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -154798,17 +154810,21 @@
    "finnkode": "480001713",
    "tittel": "Garmin Venu 3S smartklokke (pebble grey)",
    "modell": "Venu 3",
-   "pris": 3200,
+   "pris": 2900,
    "sted": "Haugesund",
    "url": "https://www.finn.no/recommerce/forsale/item/480001713",
    "publisert": "2026-11-01",
    "forst_sett": "2026-11-01 12:41",
-   "sist_sett": "2026-11-06 13:43",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-11-01",
      "pris": 3200
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 2900
     }
    ]
   },
@@ -159031,7 +159047,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/480337388",
    "publisert": "2026-11-05",
    "forst_sett": "2026-11-06 00:19",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -166002,7 +166018,7 @@
    "publisert": "2026-11-12",
    "forst_sett": "2026-11-12 14:32",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-11-12",
@@ -166721,7 +166737,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/480870655",
    "publisert": "2026-11-13",
    "forst_sett": "2026-11-13 13:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -167655,8 +167671,8 @@
    "url": "https://www.finn.no/recommerce/forsale/item/324515685",
    "publisert": "2026-11-14",
    "forst_sett": "2026-11-14 23:00",
-   "sist_sett": "2026-12-06 00:52",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-11-14",
@@ -168117,7 +168133,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481025923",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 13:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -168263,7 +168279,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481018083",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 13:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -168557,8 +168573,8 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481010436",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 13:30",
-   "sist_sett": "2026-12-07 17:41",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-11-15",
@@ -168597,8 +168613,8 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481015805",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 13:30",
-   "sist_sett": "2026-12-07 17:41",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-11-15",
@@ -168615,8 +168631,8 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481013028",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 13:30",
-   "sist_sett": "2026-12-07 17:41",
-   "aktiv": false,
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-11-15",
@@ -168793,7 +168809,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481079819",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -168851,7 +168867,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481080677",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -169011,7 +169027,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481066124",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -169247,7 +169263,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481046345",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -169341,7 +169357,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481035763",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -169537,7 +169553,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481086250",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -169558,12 +169574,12 @@
    "finnkode": "481079400",
    "tittel": "Garmin, Forerunner 255 musikk, Smartklokke med svart silikonrem",
    "modell": "Forerunner 255",
-   "pris": 1650,
+   "pris": 1550,
    "sted": "Tiller",
    "url": "https://www.finn.no/recommerce/forsale/item/481079400",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -169577,6 +169593,10 @@
     {
      "dato": "2026-11-25",
      "pris": 1650
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 1550
     }
    ]
   },
@@ -169589,7 +169609,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481064110",
    "publisert": "2026-11-15",
    "forst_sett": "2026-11-15 23:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -169895,7 +169915,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481124197",
    "publisert": "2026-11-16",
    "forst_sett": "2026-11-16 14:23",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -170241,7 +170261,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481138803",
    "publisert": "2026-11-16",
    "forst_sett": "2026-11-17 02:39",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -170321,7 +170341,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481135691",
    "publisert": "2026-11-16",
    "forst_sett": "2026-11-17 02:39",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -170489,7 +170509,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481156653",
    "publisert": "2026-11-16",
    "forst_sett": "2026-11-17 02:39",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -170885,7 +170905,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481181256",
    "publisert": "2026-11-17",
    "forst_sett": "2026-11-17 15:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171019,7 +171039,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481228601",
    "publisert": "2026-11-17",
    "forst_sett": "2026-11-18 01:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171125,7 +171145,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481221032",
    "publisert": "2026-11-17",
    "forst_sett": "2026-11-18 01:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171253,7 +171273,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481183763",
    "publisert": "2026-11-17",
    "forst_sett": "2026-11-18 01:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171337,7 +171357,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481214284",
    "publisert": "2026-11-17",
    "forst_sett": "2026-11-18 01:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171381,7 +171401,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481209244",
    "publisert": "2026-11-17",
    "forst_sett": "2026-11-18 01:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171399,7 +171419,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481203219",
    "publisert": "2026-11-17",
    "forst_sett": "2026-11-18 01:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171777,7 +171797,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481291912",
    "publisert": "2026-11-18",
    "forst_sett": "2026-11-19 00:56",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -171795,7 +171815,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481290075",
    "publisert": "2026-11-18",
    "forst_sett": "2026-11-19 00:56",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -172541,7 +172561,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481324111",
    "publisert": "2026-11-19",
    "forst_sett": "2026-11-19 15:08",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -172559,7 +172579,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481319560",
    "publisert": "2026-11-19",
    "forst_sett": "2026-11-19 15:08",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -172577,7 +172597,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481319105",
    "publisert": "2026-11-19",
    "forst_sett": "2026-11-19 15:08",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -172599,7 +172619,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481308473",
    "publisert": "2026-11-19",
    "forst_sett": "2026-11-19 15:08",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -172689,7 +172709,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481358641",
    "publisert": "2026-11-19",
    "forst_sett": "2026-11-20 01:20",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -173001,7 +173021,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/392148297",
    "publisert": "2026-11-19",
    "forst_sett": "2026-11-20 01:20",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -173375,7 +173395,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481367618",
    "publisert": "2026-11-20",
    "forst_sett": "2026-11-20 14:51",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -173429,7 +173449,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481367408",
    "publisert": "2026-11-20",
    "forst_sett": "2026-11-20 14:51",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -173683,7 +173703,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481408095",
    "publisert": "2026-11-20",
    "forst_sett": "2026-11-21 00:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -173925,7 +173945,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481453481",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 14:15",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -173992,7 +174012,7 @@
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 14:15",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-11-21",
@@ -174049,7 +174069,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481444001",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 14:15",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -174401,7 +174421,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481424041",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 14:15",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -174525,7 +174545,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481444972",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 14:15",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -174591,7 +174611,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481488479",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 23:49",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -174833,7 +174853,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481472773",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 23:49",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -174941,7 +174961,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481465366",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 23:49",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -174999,7 +175019,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481462177",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 23:49",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -175039,7 +175059,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481459656",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 23:49",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -175115,7 +175135,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481454989",
    "publisert": "2026-11-21",
    "forst_sett": "2026-11-21 23:49",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176011,7 +176031,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481552878",
    "publisert": "2026-11-22",
    "forst_sett": "2026-11-23 00:17",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176159,7 +176179,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481532367",
    "publisert": "2026-11-22",
    "forst_sett": "2026-11-23 00:17",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176231,7 +176251,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481531572",
    "publisert": "2026-11-22",
    "forst_sett": "2026-11-23 00:17",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176271,7 +176291,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481529726",
    "publisert": "2026-11-22",
    "forst_sett": "2026-11-23 00:17",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176329,7 +176349,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481564725",
    "publisert": "2026-11-22",
    "forst_sett": "2026-11-23 00:17",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176383,7 +176403,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481550399",
    "publisert": "2026-11-22",
    "forst_sett": "2026-11-23 00:17",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176423,7 +176443,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481525463",
    "publisert": "2026-11-22",
    "forst_sett": "2026-11-23 00:17",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176511,7 +176531,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481610009",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176573,7 +176593,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481607986",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176653,7 +176673,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481594589",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176711,7 +176731,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/477318103",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176747,7 +176767,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481592276",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176787,7 +176807,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481590484",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176845,7 +176865,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481585266",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176961,7 +176981,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481618800",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176979,7 +176999,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481614526",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -176997,7 +177017,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481588909",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -177019,7 +177039,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481586600",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-23 16:42",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -177077,7 +177097,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481646492",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-24 04:51",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -177571,7 +177591,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481644703",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-24 04:51",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -177677,7 +177697,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481623695",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-24 04:51",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -177703,7 +177723,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481623675",
    "publisert": "2026-11-23",
    "forst_sett": "2026-11-24 04:51",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -178017,7 +178037,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481659983",
    "publisert": "2026-11-24",
    "forst_sett": "2026-11-24 16:33",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -178227,7 +178247,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481671924",
    "publisert": "2026-11-24",
    "forst_sett": "2026-11-24 16:33",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -178659,7 +178679,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481686985",
    "publisert": "2026-11-24",
    "forst_sett": "2026-11-25 02:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -178789,7 +178809,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481749659",
    "publisert": "2026-11-25",
    "forst_sett": "2026-11-25 16:18",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -178959,7 +178979,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481726402",
    "publisert": "2026-11-25",
    "forst_sett": "2026-11-25 16:18",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -178981,7 +179001,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481726120",
    "publisert": "2026-11-25",
    "forst_sett": "2026-11-25 16:18",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179071,7 +179091,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481718281",
    "publisert": "2026-11-25",
    "forst_sett": "2026-11-25 16:18",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179527,7 +179547,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481770684",
    "publisert": "2026-11-25",
    "forst_sett": "2026-11-26 02:37",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179599,7 +179619,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481767233",
    "publisert": "2026-11-25",
    "forst_sett": "2026-11-26 02:37",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179621,7 +179641,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481758984",
    "publisert": "2026-11-25",
    "forst_sett": "2026-11-26 02:37",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179757,7 +179777,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481800659",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179840,17 +179860,21 @@
    "finnkode": "481793397",
    "tittel": "Garmin Forerunner 955 Solar smartklokke",
    "modell": "Forerunner 955",
-   "pris": 2200,
+   "pris": 1800,
    "sted": "Bergen",
    "url": "https://www.finn.no/recommerce/forsale/item/481793397",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-11-26",
      "pris": 2200
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 1800
     }
    ]
   },
@@ -179863,7 +179887,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481786904",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179881,7 +179905,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481784259",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -179997,7 +180021,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/397371671",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180015,7 +180039,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481793357",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180037,7 +180061,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/460367577",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180073,7 +180097,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481783732",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-26 15:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180163,7 +180187,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481837240",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180217,7 +180241,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481834671",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180315,7 +180339,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481831326",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180352,7 +180376,7 @@
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-11-27",
@@ -180409,7 +180433,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481818390",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180427,7 +180451,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481833489",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180445,7 +180469,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481831701",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180463,7 +180487,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481829489",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180481,7 +180505,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481816888",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180499,7 +180523,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481839404",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 02:31",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180535,7 +180559,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481862814",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180553,7 +180577,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481858197",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180597,7 +180621,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481857846",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180615,7 +180639,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481856953",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180633,7 +180657,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481856460",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180687,7 +180711,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481851954",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180705,7 +180729,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481852015",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180741,7 +180765,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481852062",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -180777,7 +180801,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481853155",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181018,12 +181042,12 @@
    "finnkode": "481812539",
    "tittel": "Ubrukt Garmin Fenix 8 AMOLED 47 mm GPS-smartklokke",
    "modell": "Fenix 8",
-   "pris": 7000,
+   "pris": 6500,
    "sted": "Oslo",
    "url": "https://www.finn.no/recommerce/forsale/item/481812539",
    "publisert": "2026-11-26",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181037,6 +181061,10 @@
     {
      "dato": "2026-12-03",
      "pris": 7000
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 6500
     }
    ]
   },
@@ -181049,7 +181077,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481857263",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181067,7 +181095,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481855064",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181129,7 +181157,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481845270",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181147,7 +181175,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481842669",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181165,7 +181193,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481842618",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181178,17 +181206,21 @@
    "finnkode": "481864369",
    "tittel": "Garmin Forerunner 945 - strøken!",
    "modell": "Forerunner 945",
-   "pris": 1450,
+   "pris": 1350,
    "sted": "Hosle",
    "url": "https://www.finn.no/recommerce/forsale/item/481864369",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-11-27",
      "pris": 1450
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 1350
     }
    ]
   },
@@ -181237,7 +181269,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481841815",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-27 15:43",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181273,7 +181305,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481888606",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181353,7 +181385,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481883671",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181455,7 +181487,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481879035",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181477,7 +181509,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481874679",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181567,7 +181599,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481870025",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181629,7 +181661,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481888048",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181647,7 +181679,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481887602",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181665,7 +181697,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481879249",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181683,7 +181715,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481878876",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181705,7 +181737,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481873746",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181723,7 +181755,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481886537",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181741,7 +181773,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481885928",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181789,7 +181821,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481879480",
    "publisert": "2026-11-27",
    "forst_sett": "2026-11-28 02:11",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181807,7 +181839,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481917210",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 14:55",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181843,7 +181875,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481913318",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 14:55",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181879,7 +181911,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/476719884",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 14:55",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181901,7 +181933,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481909468",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 14:55",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -181973,7 +182005,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481901419",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 14:55",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182125,7 +182157,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481897812",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-28 14:55",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182237,7 +182269,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481945978",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182291,7 +182323,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481940021",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182309,7 +182341,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481939109",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182327,7 +182359,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481938676",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182345,7 +182377,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481924846",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182363,7 +182395,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481938005",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182501,7 +182533,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481927520",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182555,7 +182587,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481924218",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182631,7 +182663,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481923519",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-29 00:25",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182744,7 +182776,7 @@
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-11-29",
@@ -182769,7 +182801,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481976372",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182841,7 +182873,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481974698",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182863,7 +182895,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481973474",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182881,7 +182913,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481971545",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182935,7 +182967,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481965408",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -182953,7 +182985,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481964019",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183007,7 +183039,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481962567",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183235,7 +183267,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481951529",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183275,7 +183307,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481967617",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183293,7 +183325,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/478693225",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183345,7 +183377,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481957190",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183363,7 +183395,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481964618",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183399,7 +183431,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481958071",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183417,7 +183449,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481957876",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-29 14:58",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183475,7 +183507,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482027634",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183533,7 +183565,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482025886",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183570,7 +183602,7 @@
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-11-30",
@@ -183587,7 +183619,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482024253",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183623,7 +183655,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482021770",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183641,7 +183673,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482020414",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183695,7 +183727,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482014512",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183803,7 +183835,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482006415",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183869,7 +183901,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482004788",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183891,7 +183923,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482003992",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183909,7 +183941,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482001815",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183963,7 +183995,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482000082",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -183999,7 +184031,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481997400",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184017,7 +184049,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481996458",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184035,7 +184067,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481993041",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184076,7 +184108,7 @@
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-11-30",
@@ -184151,7 +184183,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482026686",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184173,7 +184205,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482022389",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184191,7 +184223,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482019870",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184227,7 +184259,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482005843",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184297,7 +184329,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481996774",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184333,7 +184365,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481988695",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184355,7 +184387,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482030393",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184409,7 +184441,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482007870",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184445,7 +184477,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481999864",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184463,7 +184495,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481997582",
    "publisert": "2026-11-29",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184489,7 +184521,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481848126",
    "publisert": "2026-11-28",
    "forst_sett": "2026-11-30 00:44",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184543,7 +184575,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482064033",
    "publisert": "2026-11-30",
    "forst_sett": "2026-11-30 17:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184587,7 +184619,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482061199",
    "publisert": "2026-11-30",
    "forst_sett": "2026-11-30 17:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184642,7 +184674,7 @@
    "publisert": "2026-11-30",
    "forst_sett": "2026-11-30 17:36",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-11-30",
@@ -184739,7 +184771,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482045865",
    "publisert": "2026-11-30",
    "forst_sett": "2026-11-30 17:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184833,7 +184865,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482040158",
    "publisert": "2026-11-30",
    "forst_sett": "2026-11-30 17:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -184935,7 +184967,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482034867",
    "publisert": "2026-11-30",
    "forst_sett": "2026-11-30 17:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185011,7 +185043,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482054670",
    "publisert": "2026-11-30",
    "forst_sett": "2026-11-30 17:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185033,7 +185065,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481873854",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185099,7 +185131,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482093595",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185129,7 +185161,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482091841",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185187,7 +185219,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482089584",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185241,7 +185273,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482086362",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185281,7 +185313,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482083712",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185317,7 +185349,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482080760",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185371,7 +185403,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482078270",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185389,7 +185421,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482076332",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185473,7 +185505,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482071149",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185540,17 +185572,21 @@
    "finnkode": "482069333",
    "tittel": "Garmin Fenix 9 Pro Inreach 47mm",
    "modell": "Fenix 9",
-   "pris": 11499,
+   "pris": 10999,
    "sted": "Lysaker",
    "url": "https://www.finn.no/recommerce/forsale/item/482069333",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-01",
      "pris": 11499
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 10999
     }
    ]
   },
@@ -185576,12 +185612,12 @@
    "finnkode": "481924471",
    "tittel": "Garmin Forerunner 210",
    "modell": "Forerunner 210",
-   "pris": 300,
+   "pris": 250,
    "sted": "Gravdal",
    "url": "https://www.finn.no/recommerce/forsale/item/481924471",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185591,6 +185627,10 @@
     {
      "dato": "2026-12-07",
      "pris": 300
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 250
     }
    ]
   },
@@ -185603,7 +185643,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482078880",
    "publisert": "2026-11-30",
    "forst_sett": "2026-12-01 09:21",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185670,7 +185710,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-02 09:30",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-02",
@@ -185807,7 +185847,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482144736",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -185963,7 +186003,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482134026",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186035,7 +186075,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482111595",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186173,7 +186213,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482120258",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186208,12 +186248,12 @@
    "finnkode": "482117605",
    "tittel": "Garmin forerunner 965 (whitestone)",
    "modell": "Forerunner 965",
-   "pris": 4300,
+   "pris": 4000,
    "sted": "Halden",
    "url": "https://www.finn.no/recommerce/forsale/item/482117605",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186239,6 +186279,10 @@
     {
      "dato": "2026-12-07",
      "pris": 4300
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 4000
     }
    ]
   },
@@ -186269,7 +186313,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482112997",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186309,7 +186353,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482108317",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186389,7 +186433,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482102848",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186429,7 +186473,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482101149",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186469,7 +186513,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482159748",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186509,7 +186553,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482147183",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186531,7 +186575,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482147480",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186549,7 +186593,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/479582002",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186593,7 +186637,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482119393",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186611,7 +186655,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482111733",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186729,7 +186773,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482131246",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186765,7 +186809,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482119869",
    "publisert": "2026-12-01",
    "forst_sett": "2026-12-02 09:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186787,7 +186831,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482235067",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186827,7 +186871,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482229834",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186863,7 +186907,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482225942",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186881,7 +186925,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482224789",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186917,7 +186961,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482224650",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -186928,19 +186972,23 @@
   },
   "482223048": {
    "finnkode": "482223048",
-   "tittel": "Garmin Fenix 9 multisport-GPS-klokke",
+   "tittel": "Garmin Fenix 9 Helt ny, uåpnet, kvittering",
    "modell": "Fenix 9",
-   "pris": 9999,
+   "pris": 9750,
    "sted": "Oslo",
    "url": "https://www.finn.no/recommerce/forsale/item/482223048",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
      "pris": 9999
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 9750
     }
    ]
   },
@@ -187008,7 +187056,7 @@
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187026,7 +187074,7 @@
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187048,7 +187096,7 @@
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187066,7 +187114,7 @@
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187088,7 +187136,7 @@
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187106,7 +187154,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187136,7 +187184,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187153,7 +187201,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482211723",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187172,7 +187220,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187207,7 +187255,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482210712",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187226,7 +187274,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187244,7 +187292,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187266,7 +187314,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187305,7 +187353,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482201297",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187327,7 +187375,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482197226",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187363,7 +187411,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482193152",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187381,7 +187429,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482192657",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187399,7 +187447,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482190591",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187417,7 +187465,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482189567",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187435,7 +187483,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482178287",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187453,7 +187501,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482180270",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187489,7 +187537,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/480480704",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187562,7 +187610,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187623,7 +187671,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482167714",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187677,7 +187725,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482160724",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187722,7 +187770,7 @@
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
@@ -187757,7 +187805,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482203064",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187775,7 +187823,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482195489",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187811,7 +187859,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482194160",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187824,17 +187872,21 @@
    "finnkode": "482192230",
    "tittel": "Garmin fenix 8 AMOLED 51mm GPS (slate gray/stainless steel)",
    "modell": "Fenix 8",
-   "pris": 8500,
+   "pris": 8000,
    "sted": "Oslo",
    "url": "https://www.finn.no/recommerce/forsale/item/482192230",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-03",
      "pris": 8500
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 8000
     }
    ]
   },
@@ -187873,7 +187925,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481269933",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187891,7 +187943,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482171514",
    "publisert": "2026-12-02",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187927,7 +187979,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482225348",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187945,7 +187997,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482216482",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-03 14:07",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187967,7 +188019,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/481785157",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -187989,7 +188041,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482280805",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188007,7 +188059,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482277622",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188038,12 +188090,12 @@
    "finnkode": "482278830",
    "tittel": "Garmin fēnix 6X Sapphire GPS-klokke 51 mm svart",
    "modell": "Annet",
-   "pris": 2100,
+   "pris": 2000,
    "sted": "Langesund",
    "url": "https://www.finn.no/recommerce/forsale/item/482278830",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188053,6 +188105,10 @@
     {
      "dato": "2026-12-06",
      "pris": 2100
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 2000
     }
    ]
   },
@@ -188065,7 +188121,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482278685",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188083,7 +188139,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482278146",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188149,7 +188205,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482276157",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188167,7 +188223,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482275774",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188185,7 +188241,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482274442",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188203,7 +188259,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482271506",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188221,7 +188277,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482269530",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188239,7 +188295,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482267707",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188293,7 +188349,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482266585",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188311,7 +188367,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482266401",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188329,7 +188385,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482251998",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188351,7 +188407,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482260552",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188428,7 +188484,7 @@
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-04",
@@ -188446,7 +188502,7 @@
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-04",
@@ -188485,7 +188541,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482243465",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188507,7 +188563,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482241764",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188525,7 +188581,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482274348",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188543,7 +188599,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482250347",
    "publisert": "2026-12-03",
    "forst_sett": "2026-12-04 10:30",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188569,7 +188625,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482318025",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188609,7 +188665,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482243435",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188627,7 +188683,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482306541",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188645,7 +188701,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482303810",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188664,7 +188720,7 @@
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-04",
@@ -188681,7 +188737,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482302090",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188699,7 +188755,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482301846",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188717,7 +188773,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482294087",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188735,7 +188791,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482296247",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188757,7 +188813,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482295164",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188797,7 +188853,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482294128",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188815,7 +188871,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482293499",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188851,7 +188907,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482291183",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188869,7 +188925,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/466107330",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188905,7 +188961,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482283839",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188941,7 +188997,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/379447714",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -188959,7 +189015,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482301743",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-04 20:36",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189013,7 +189069,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482352058",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189031,7 +189087,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482328051",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189067,7 +189123,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482346688",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189125,7 +189181,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/448881111",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189143,7 +189199,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482336048",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189156,17 +189212,21 @@
    "finnkode": "482335015",
    "tittel": "Garmin Fenix 5 plus GPS-smartklokke med hvit reim",
    "modell": "Tilbehør",
-   "pris": 800,
+   "pris": 600,
    "sted": "Oslo",
    "url": "https://www.finn.no/recommerce/forsale/item/482335015",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-05",
      "pris": 800
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 600
     }
    ]
   },
@@ -189197,7 +189257,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482334473",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189215,7 +189275,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482332214",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189241,7 +189301,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482332734",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189259,7 +189319,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482331741",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189277,7 +189337,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482331416",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189299,7 +189359,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482331580",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189353,7 +189413,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482330846",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189371,7 +189431,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482329012",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189393,7 +189453,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482324669",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189415,7 +189475,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482324754",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189451,7 +189511,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482322321",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189469,7 +189529,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482320183",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189487,7 +189547,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482318718",
    "publisert": "2026-12-04",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189505,7 +189565,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482328013",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-05 15:00",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189617,7 +189677,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482382168",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189635,7 +189695,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482381517",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189671,7 +189731,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482377653",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189689,7 +189749,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482375741",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189729,7 +189789,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482374440",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189751,7 +189811,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/439332419",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189787,7 +189847,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/468278989",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189831,7 +189891,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482366339",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189849,7 +189909,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482365543",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189862,12 +189922,12 @@
    "finnkode": "482365172",
    "tittel": "Ny Garmin Venu 4 45mm - Lykt / EKG / Høytaler & Mic 🔥",
    "modell": "Venu 4",
-   "pris": 3779,
+   "pris": 3737,
    "sted": "Sandnes",
    "url": "https://www.finn.no/recommerce/forsale/item/482365172",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189881,6 +189941,10 @@
     {
      "dato": "2026-12-07",
      "pris": 3779
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 3737
     }
    ]
   },
@@ -189911,7 +189975,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482362328",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189929,7 +189993,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482362287",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -189947,7 +190011,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482359762",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190001,7 +190065,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482356537",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190019,7 +190083,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482372570",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190041,7 +190105,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482362807",
    "publisert": "2026-12-05",
    "forst_sett": "2026-12-06 00:52",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190081,7 +190145,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482418394",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190099,7 +190163,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/477808906",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190121,7 +190185,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482411725",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190161,7 +190225,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482406878",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190179,7 +190243,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482406945",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190197,7 +190261,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482402827",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190215,7 +190279,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482402329",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190233,7 +190297,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482400787",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190251,7 +190315,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482402169",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190274,7 +190338,7 @@
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-06",
@@ -190291,7 +190355,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482397925",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190345,7 +190409,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482392506",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190363,7 +190427,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482390481",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190381,7 +190445,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482389276",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190399,7 +190463,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/396489110",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190417,7 +190481,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482401194",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190453,7 +190517,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482380106",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190475,7 +190539,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482388319",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-06 15:12",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190511,7 +190575,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482459046",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190529,7 +190593,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482458047",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190569,7 +190633,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482448060",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190588,7 +190652,7 @@
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-07",
@@ -190623,7 +190687,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482437906",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190641,7 +190705,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482356327",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190663,7 +190727,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482438081",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190685,7 +190749,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482435929",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190704,7 +190768,7 @@
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-07",
@@ -190721,7 +190785,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482427658",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190739,7 +190803,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/450493588",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190757,7 +190821,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482424040",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190775,7 +190839,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482457920",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190793,7 +190857,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482455646",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190811,7 +190875,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482442468",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190829,7 +190893,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482431246",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190865,7 +190929,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482450075",
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190884,7 +190948,7 @@
    "publisert": "2026-12-06",
    "forst_sett": "2026-12-07 00:57",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-07",
@@ -190937,7 +191001,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482489395",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190955,7 +191019,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482444906",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190973,7 +191037,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482488066",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -190991,7 +191055,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482486613",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191009,7 +191073,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482485121",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191026,12 +191090,12 @@
    "finnkode": "482482546",
    "tittel": "Garmin Fenix 7X Pro Sapphire Solar -2026",
    "modell": "Fenix 7",
-   "pris": 5800,
+   "pris": 5700,
    "sted": "Bergen",
    "url": "https://www.finn.no/recommerce/forsale/item/482482546",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191045,6 +191109,10 @@
     {
      "dato": "2026-12-08",
      "pris": 5800
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 5700
     }
    ]
   },
@@ -191088,17 +191156,21 @@
    "finnkode": "482479458",
    "tittel": "Garmin Forerunner 955 GPS, svart",
    "modell": "Forerunner 955",
-   "pris": 2600,
+   "pris": 2400,
    "sted": "Bryne",
    "url": "https://www.finn.no/recommerce/forsale/item/482479458",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-07",
      "pris": 2600
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 2400
     }
    ]
   },
@@ -191111,7 +191183,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482478835",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191129,7 +191201,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482474884",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191147,7 +191219,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482474786",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191165,7 +191237,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/424833124",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191183,7 +191255,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482473662",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191219,7 +191291,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482467791",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191237,7 +191309,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482466193",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191258,17 +191330,21 @@
    "finnkode": "482494256",
    "tittel": "Garmin Fenix 6 pro Solar GPS-smartklokke svart",
    "modell": "Fenix 6",
-   "pris": 1800,
+   "pris": 1500,
    "sted": "Horten",
    "url": "https://www.finn.no/recommerce/forsale/item/482494256",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-07",
      "pris": 1800
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 1500
     }
    ]
   },
@@ -191281,7 +191357,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482491568",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191299,7 +191375,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482481540",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191317,7 +191393,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482481281",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191335,7 +191411,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482481111",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191353,7 +191429,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482469514",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191371,7 +191447,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482469831",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191389,7 +191465,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482468753",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191407,7 +191483,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482463827",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191425,7 +191501,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482493107",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191443,7 +191519,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482490409",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-07 17:41",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191474,17 +191550,21 @@
    "finnkode": "482519994",
    "tittel": "Garmin Instinct 2X Solar – meget pent brukt, m/ kvittering",
    "modell": "Instinct 2",
-   "pris": 1600,
+   "pris": 1500,
    "sted": "Harstad",
    "url": "https://www.finn.no/recommerce/forsale/item/482519994",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
      "pris": 1600
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 1500
     }
    ]
   },
@@ -191492,17 +191572,21 @@
    "finnkode": "482519879",
    "tittel": "Ubrukt Garmin VENUE3",
    "modell": "Venu",
-   "pris": 3500,
+   "pris": 3000,
    "sted": "Mysen",
    "url": "https://www.finn.no/recommerce/forsale/item/482519879",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
      "pris": 3500
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 3000
     }
    ]
   },
@@ -191533,7 +191617,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482517465",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191569,7 +191653,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482515138",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191587,7 +191671,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482513811",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191605,7 +191689,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482512257",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191623,7 +191707,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482512078",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191641,7 +191725,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482511791",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191659,7 +191743,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/440835730",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191695,7 +191779,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482508317",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191713,7 +191797,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482509049",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191731,7 +191815,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482508213",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191749,7 +191833,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482507496",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191785,7 +191869,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482504127",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191803,7 +191887,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482506250",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191822,7 +191906,7 @@
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
@@ -191839,7 +191923,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482501806",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191857,7 +191941,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482499329",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191875,7 +191959,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482498167",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191893,7 +191977,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482497167",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191911,7 +191995,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482475033",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191947,7 +192031,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482496407",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191965,7 +192049,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482495057",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -191983,7 +192067,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482513104",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192001,7 +192085,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482507312",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192019,7 +192103,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482498417",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192037,7 +192121,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482508442",
    "publisert": "2026-12-07",
    "forst_sett": "2026-12-08 06:59",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192073,7 +192157,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482571100",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192091,7 +192175,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482570712",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192109,7 +192193,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482570777",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192122,17 +192206,21 @@
    "finnkode": "482570440",
    "tittel": "Polar Vantage M3 - str s-l / greige gold",
    "modell": "Annet",
-   "pris": 2200,
+   "pris": 2100,
    "sted": "Oslo",
    "url": "https://www.finn.no/recommerce/forsale/item/482570440",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
      "pris": 2200
+    },
+    {
+     "dato": "2026-12-09",
+     "pris": 2100
     }
    ]
   },
@@ -192145,7 +192233,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/449187879",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192163,7 +192251,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482567768",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192181,7 +192269,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482567830",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192199,7 +192287,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482564138",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192217,7 +192305,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482562967",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192235,7 +192323,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482561842",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192253,7 +192341,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482562026",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192271,7 +192359,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482560856",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192289,7 +192377,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482557467",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192307,7 +192395,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482555753",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192325,7 +192413,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482555163",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192343,7 +192431,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482553048",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192361,7 +192449,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482545947",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192379,7 +192467,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482544141",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192397,7 +192485,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482541143",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192416,7 +192504,7 @@
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
@@ -192434,7 +192522,7 @@
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
@@ -192451,7 +192539,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482537788",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192469,7 +192557,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482532472",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192488,7 +192576,7 @@
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
@@ -192505,7 +192593,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482530858",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192523,7 +192611,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482513502",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192541,7 +192629,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482529617",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192559,7 +192647,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482524983",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192577,7 +192665,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482524042",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192595,7 +192683,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482523361",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192613,7 +192701,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482523147",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192631,7 +192719,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482520361",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192649,7 +192737,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482518296",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192667,7 +192755,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482562750",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192686,7 +192774,7 @@
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
    "sist_sett": "2026-12-08 23:13",
-   "aktiv": true,
+   "aktiv": false,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
@@ -192703,7 +192791,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482526196",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192721,7 +192809,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482522796",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192739,7 +192827,7 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482555793",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
@@ -192757,12 +192845,552 @@
    "url": "https://www.finn.no/recommerce/forsale/item/482547907",
    "publisert": "2026-12-08",
    "forst_sett": "2026-12-08 23:13",
-   "sist_sett": "2026-12-08 23:13",
+   "sist_sett": "2026-12-09 19:42",
    "aktiv": true,
    "prishistorikk": [
     {
      "dato": "2026-12-08",
      "pris": 800
+    }
+   ]
+  },
+  "482619955": {
+   "finnkode": "482619955",
+   "tittel": "Garmin Fenix 5X med flere reimer",
+   "modell": "Tilbehør",
+   "pris": 1500,
+   "sted": "Kvelde",
+   "url": "https://www.finn.no/recommerce/forsale/item/482619955",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1500
+    }
+   ]
+  },
+  "482618462": {
+   "finnkode": "482618462",
+   "tittel": "Garmin Fenix 7 smartklokke",
+   "modell": "Fenix 7",
+   "pris": 2299,
+   "sted": "Nesttun",
+   "url": "https://www.finn.no/recommerce/forsale/item/482618462",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2299
+    }
+   ]
+  },
+  "482614988": {
+   "finnkode": "482614988",
+   "tittel": "Ny Garmin Venu 3 puls/smartklokke",
+   "modell": "Venu 3",
+   "pris": 2900,
+   "sted": "Kleppe",
+   "url": "https://www.finn.no/recommerce/forsale/item/482614988",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2900
+    }
+   ]
+  },
+  "482610348": {
+   "finnkode": "482610348",
+   "tittel": "GARMIN 405 CX trenings klokke.",
+   "modell": "Annet",
+   "pris": 500,
+   "sted": "Oslo",
+   "url": "https://www.finn.no/recommerce/forsale/item/482610348",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 500
+    }
+   ]
+  },
+  "482607402": {
+   "finnkode": "482607402",
+   "tittel": "Garmin Fenix 7 hvit og blå. NY",
+   "modell": "Fenix 7",
+   "pris": 5500,
+   "sted": "Brandbu",
+   "url": "https://www.finn.no/recommerce/forsale/item/482607402",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 5500
+    }
+   ]
+  },
+  "482605660": {
+   "finnkode": "482605660",
+   "tittel": "Garmin vívoactive 6 – 42 mm – Lunar Gold/Bone – som ny",
+   "modell": "Vivoactive 6",
+   "pris": 2300,
+   "sted": "Moss",
+   "url": "https://www.finn.no/recommerce/forsale/item/482605660",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2300
+    }
+   ]
+  },
+  "482604229": {
+   "finnkode": "482604229",
+   "tittel": "Garmin Venu 2S Rose smartklokke 40 mm hvit og gull",
+   "modell": "Venu 2",
+   "pris": 1400,
+   "sted": "Oslo",
+   "url": "https://www.finn.no/recommerce/forsale/item/482604229",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1400
+    }
+   ]
+  },
+  "482601965": {
+   "finnkode": "482601965",
+   "tittel": "Garmin Venu AMOLED smartklokke",
+   "modell": "Venu",
+   "pris": 800,
+   "sted": "Jessheim",
+   "url": "https://www.finn.no/recommerce/forsale/item/482601965",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 800
+    }
+   ]
+  },
+  "482601923": {
+   "finnkode": "482601923",
+   "tittel": "Garmin Fenix 7X Pro Sapphire Solar GPS-klokke",
+   "modell": "Fenix 7",
+   "pris": 6000,
+   "sted": "Skedsmokorset",
+   "url": "https://www.finn.no/recommerce/forsale/item/482601923",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 6000
+    }
+   ]
+  },
+  "482601180": {
+   "finnkode": "482601180",
+   "tittel": "Samsung Galaxy Watch8 Classic – som ny, uten riper",
+   "modell": "Annet",
+   "pris": 2100,
+   "sted": "Trondheim",
+   "url": "https://www.finn.no/recommerce/forsale/item/482601180",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2100
+    }
+   ]
+  },
+  "482597016": {
+   "finnkode": "482597016",
+   "tittel": "Garmin Lily 2 Active smartklokke, grønn",
+   "modell": "Lily 2",
+   "pris": 3032,
+   "sted": "Arendal",
+   "url": "https://www.finn.no/recommerce/forsale/item/482597016",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 3032
+    }
+   ]
+  },
+  "482595407": {
+   "finnkode": "482595407",
+   "tittel": "Garmin Venu 2S 40 mm smartklokke, grå/skifer",
+   "modell": "Venu 2",
+   "pris": 2356,
+   "sted": "Namsos",
+   "url": "https://www.finn.no/recommerce/forsale/item/482595407",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2356
+    }
+   ]
+  },
+  "482594953": {
+   "finnkode": "482594953",
+   "tittel": "Garmin Venu 2S 40 mm smartklokke, grå/skifer",
+   "modell": "Venu 2",
+   "pris": 2356,
+   "sted": "Harstad",
+   "url": "https://www.finn.no/recommerce/forsale/item/482594953",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2356
+    }
+   ]
+  },
+  "482594271": {
+   "finnkode": "482594271",
+   "tittel": "Garmin Venu 2S 40 mm smartklokke, grå/skifer",
+   "modell": "Venu 2",
+   "pris": 2513,
+   "sted": "Harstad",
+   "url": "https://www.finn.no/recommerce/forsale/item/482594271",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2513
+    }
+   ]
+  },
+  "482588562": {
+   "finnkode": "482588562",
+   "tittel": "Garmin Venu 2 - til hyggelig julepris!",
+   "modell": "Venu 2",
+   "pris": 1500,
+   "sted": "Vollen",
+   "url": "https://www.finn.no/recommerce/forsale/item/482588562",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1500
+    }
+   ]
+  },
+  "482580035": {
+   "finnkode": "482580035",
+   "tittel": "Garmin Fēnix 5, svart",
+   "modell": "Annet",
+   "pris": 500,
+   "sted": "Fjellhamar",
+   "url": "https://www.finn.no/recommerce/forsale/item/482580035",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 500
+    }
+   ]
+  },
+  "482579491": {
+   "finnkode": "482579491",
+   "tittel": "Garmin Fenix 9 Pro inReach Ti Smartwatch - 51mm",
+   "modell": "Fenix 9",
+   "pris": 12500,
+   "sted": "Trondheim",
+   "url": "https://www.finn.no/recommerce/forsale/item/482579491",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 12500
+    }
+   ]
+  },
+  "482578342": {
+   "finnkode": "482578342",
+   "tittel": "Garmin vivoactive 5",
+   "modell": "Vivoactive 5",
+   "pris": 1000,
+   "sted": "Skien",
+   "url": "https://www.finn.no/recommerce/forsale/item/482578342",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1000
+    }
+   ]
+  },
+  "482578214": {
+   "finnkode": "482578214",
+   "tittel": "Stilig og minimalistisk klokkestativ",
+   "modell": "Annet",
+   "pris": 99,
+   "sted": "Stavanger",
+   "url": "https://www.finn.no/recommerce/forsale/item/482578214",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 99
+    }
+   ]
+  },
+  "482575659": {
+   "finnkode": "482575659",
+   "tittel": "Lite og pent brukt Garmin fenix 9 pro inReach DLC 51mm selges for en god pris!",
+   "modell": "Fenix 9",
+   "pris": 12490,
+   "sted": "Strømmen",
+   "url": "https://www.finn.no/recommerce/forsale/item/482575659",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 12490
+    }
+   ]
+  },
+  "482619409": {
+   "finnkode": "482619409",
+   "tittel": "Garmin fēnix 6X Sapphire multisportklokke med GPS, svart",
+   "modell": "Annet",
+   "pris": 1900,
+   "sted": "Heimdal",
+   "url": "https://www.finn.no/recommerce/forsale/item/482619409",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1900
+    }
+   ]
+  },
+  "482605165": {
+   "finnkode": "482605165",
+   "tittel": "Nye Garmin-reimer fra 90 kr stk (20 mm QuickFit)",
+   "modell": "Tilbehør",
+   "pris": 90,
+   "sted": "Tiller",
+   "url": "https://www.finn.no/recommerce/forsale/item/482605165",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 90
+    }
+   ]
+  },
+  "482590375": {
+   "finnkode": "482590375",
+   "tittel": "Ubrukt Garmin Fenix 8 47mm",
+   "modell": "Fenix 8",
+   "pris": 6800,
+   "sted": "Oslo",
+   "url": "https://www.finn.no/recommerce/forsale/item/482590375",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 6800
+    }
+   ]
+  },
+  "482577109": {
+   "finnkode": "482577109",
+   "tittel": "Garmin titanium reim 22mm",
+   "modell": "Tilbehør",
+   "pris": 1800,
+   "sted": "Selbustrand",
+   "url": "https://www.finn.no/recommerce/forsale/item/482577109",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1800
+    }
+   ]
+  },
+  "482620517": {
+   "finnkode": "482620517",
+   "tittel": "HELT NY Garmin 970 forerunner smartklokke",
+   "modell": "Forerunner",
+   "pris": 6200,
+   "sted": "Oslo",
+   "url": "https://www.finn.no/recommerce/forsale/item/482620517",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 6200
+    }
+   ]
+  },
+  "482596266": {
+   "finnkode": "482596266",
+   "tittel": "Garmin Forerunner 165 smartklokke for løping AMOLED, grå/hvit",
+   "modell": "Forerunner 165",
+   "pris": 2232,
+   "sted": "Arendal",
+   "url": "https://www.finn.no/recommerce/forsale/item/482596266",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2232
+    }
+   ]
+  },
+  "482595431": {
+   "finnkode": "482595431",
+   "tittel": "Garmin Forerunner 255 music Løpeklokke, hvit",
+   "modell": "Forerunner 255",
+   "pris": 2393,
+   "sted": "Harstad",
+   "url": "https://www.finn.no/recommerce/forsale/item/482595431",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2393
+    }
+   ]
+  },
+  "482594731": {
+   "finnkode": "482594731",
+   "tittel": "Garmin Forerunner 255 music Løpeklokke, hvit",
+   "modell": "Forerunner 255",
+   "pris": 2243,
+   "sted": "Harstad",
+   "url": "https://www.finn.no/recommerce/forsale/item/482594731",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 2243
+    }
+   ]
+  },
+  "482594387": {
+   "finnkode": "482594387",
+   "tittel": "Garmin Forerunner 55 GPS Løpeklokke, svart",
+   "modell": "Forerunner 55",
+   "pris": 1769,
+   "sted": "Harstad",
+   "url": "https://www.finn.no/recommerce/forsale/item/482594387",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1769
+    }
+   ]
+  },
+  "482594422": {
+   "finnkode": "482594422",
+   "tittel": "Garmin Forerunner 70 sportsklokke, whitestone 42,6 mm",
+   "modell": "Forerunner 70",
+   "pris": 1999,
+   "sted": "Harstad",
+   "url": "https://www.finn.no/recommerce/forsale/item/482594422",
+   "publisert": "2026-12-09",
+   "forst_sett": "2026-12-09 19:42",
+   "sist_sett": "2026-12-09 19:42",
+   "aktiv": true,
+   "prishistorikk": [
+    {
+     "dato": "2026-12-09",
+     "pris": 1999
     }
    ]
   }
