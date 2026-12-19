@@ -40778,7 +40778,7 @@
   },
   "Epix 2": {
    "median": 3000,
-   "p10": 2595,
+   "p10": 2715,
    "antall": 8
   },
   "Epix 5": {
@@ -40798,28 +40798,28 @@
   },
   "Fenix 5": {
    "median": 900,
-   "p10": 640,
-   "antall": 15
+   "p10": 650,
+   "antall": 16
   },
   "Fenix 6": {
    "median": 1500,
    "p10": 1200,
-   "antall": 34
+   "antall": 35
   },
   "Fenix 7": {
-   "median": 4000,
+   "median": 3500,
    "p10": 2740,
    "antall": 35
   },
   "Fenix 8": {
    "median": 7000,
    "p10": 6000,
-   "antall": 40
+   "antall": 39
   },
   "Fenix 9": {
    "median": 10500,
-   "p10": 9406,
-   "antall": 9
+   "p10": 9393,
+   "antall": 8
   },
   "Forerunner": {
    "median": 1900,
@@ -40852,9 +40852,9 @@
    "antall": 12
   },
   "Forerunner 265": {
-   "median": 2900,
-   "p10": 2210,
-   "antall": 13
+   "median": 2850,
+   "p10": 2205,
+   "antall": 12
   },
   "Forerunner 45": {
    "median": 520,
@@ -40867,9 +40867,9 @@
    "antall": 4
   },
   "Forerunner 570": {
-   "median": 3500,
-   "p10": 3260,
-   "antall": 3
+   "median": 3350,
+   "p10": 2710,
+   "antall": 4
   },
   "Forerunner 645": {
    "median": 600,
@@ -40887,8 +40887,8 @@
    "antall": 4
   },
   "Forerunner 745": {
-   "median": 875,
-   "p10": 750,
+   "median": 825,
+   "p10": 725,
    "antall": 6
   },
   "Forerunner 920": {
@@ -40897,9 +40897,9 @@
    "antall": 2
   },
   "Forerunner 945": {
-   "median": 1500,
-   "p10": 876,
-   "antall": 7
+   "median": 1450,
+   "p10": 907,
+   "antall": 8
   },
   "Forerunner 955": {
    "median": 2650,
@@ -40908,13 +40908,13 @@
   },
   "Forerunner 965": {
    "median": 4000,
-   "p10": 3000,
-   "antall": 11
+   "p10": 2950,
+   "antall": 10
   },
   "Forerunner 970": {
-   "median": 5500,
+   "median": 5250,
    "p10": 4500,
-   "antall": 5
+   "antall": 6
   },
   "Instinct 2": {
    "median": 2300,
@@ -40963,13 +40963,13 @@
   },
   "Venu 2": {
    "median": 1000,
-   "p10": 640,
-   "antall": 7
+   "p10": 675,
+   "antall": 6
   },
   "Venu 3": {
-   "median": 2500,
+   "median": 2450,
    "p10": 2000,
-   "antall": 7
+   "antall": 6
   },
   "Vivoactive 4": {
    "median": 600,
@@ -40977,9 +40977,9 @@
    "antall": 2
   },
   "Vivoactive 5": {
-   "median": 1250,
+   "median": 1345,
    "p10": 1000,
-   "antall": 7
+   "antall": 6
   },
   "Vivoactive 6": {
    "median": 2264,
@@ -40987,9 +40987,9 @@
    "antall": 2
   },
   "Vivomove": {
-   "median": 1300,
-   "p10": 1300,
-   "antall": 1
+   "median": 1599,
+   "p10": 1360,
+   "antall": 3
   },
   "Vivosmart 5": {
    "median": 500,
