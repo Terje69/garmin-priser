@@ -43590,11 +43590,6 @@
    "p10": 1086,
    "antall": 4
   },
-  "Descent": {
-   "median": 6900,
-   "p10": 6020,
-   "antall": 2
-  },
   "Enduro 3": {
    "median": 5000,
    "p10": 5000,
@@ -43606,9 +43601,9 @@
    "antall": 1
   },
   "Epix 2": {
-   "median": 3600,
-   "p10": 3600,
-   "antall": 1
+   "median": 3900,
+   "p10": 3660,
+   "antall": 2
   },
   "Fenix": {
    "median": 4550,
@@ -43621,24 +43616,24 @@
    "antall": 1
   },
   "Fenix 5": {
-   "median": 950,
-   "p10": 590,
-   "antall": 19
+   "median": 1000,
+   "p10": 600,
+   "antall": 21
   },
   "Fenix 6": {
    "median": 1500,
-   "p10": 1054,
+   "p10": 1090,
    "antall": 45
   },
   "Fenix 7": {
    "median": 4000,
    "p10": 2800,
-   "antall": 40
+   "antall": 39
   },
   "Fenix 8": {
-   "median": 6750,
-   "p10": 5500,
-   "antall": 31
+   "median": 6674,
+   "p10": 5490,
+   "antall": 30
   },
   "Fenix 9": {
    "median": 10500,
@@ -43686,9 +43681,9 @@
    "antall": 7
   },
   "Forerunner 55": {
-   "median": 1000,
-   "p10": 840,
-   "antall": 9
+   "median": 975,
+   "p10": 870,
+   "antall": 10
   },
   "Forerunner 570": {
    "median": 3595,
@@ -43701,9 +43696,9 @@
    "antall": 2
   },
   "Forerunner 70": {
-   "median": 1800,
-   "p10": 1530,
-   "antall": 4
+   "median": 2000,
+   "p10": 1680,
+   "antall": 3
   },
   "Forerunner 735": {
    "median": 600,
@@ -43726,18 +43721,18 @@
    "antall": 9
   },
   "Forerunner 955": {
-   "median": 2600,
-   "p10": 1959,
-   "antall": 7
+   "median": 2300,
+   "p10": 1885,
+   "antall": 8
   },
   "Forerunner 965": {
-   "median": 3925,
+   "median": 4000,
    "p10": 3499,
-   "antall": 12
+   "antall": 11
   },
   "Forerunner 970": {
-   "median": 6000,
-   "p10": 5600,
+   "median": 5900,
+   "p10": 5580,
    "antall": 3
   },
   "Instinct": {
@@ -43756,9 +43751,9 @@
    "antall": 3
   },
   "Lily 2": {
-   "median": 1825,
-   "p10": 1225,
-   "antall": 4
+   "median": 1900,
+   "p10": 1780,
+   "antall": 3
   },
   "Quatix 7": {
    "median": 4999,
@@ -43783,7 +43778,12 @@
   "Venu 3": {
    "median": 2000,
    "p10": 1600,
-   "antall": 8
+   "antall": 9
+  },
+  "Venu 4": {
+   "median": 4200,
+   "p10": 3640,
+   "antall": 3
   },
   "Venu SQ": {
    "median": 925,
@@ -43806,9 +43806,9 @@
    "antall": 2
   },
   "Vivoactive 5": {
-   "median": 1550,
-   "p10": 1100,
-   "antall": 6
+   "median": 1400,
+   "p10": 1120,
+   "antall": 7
   },
   "Vivoactive 6": {
    "median": 2500,
